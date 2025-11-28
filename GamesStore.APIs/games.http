@@ -1,0 +1,32 @@
+GET http://localhost:5074/games
+
+###
+GET http://localhost:5074/games/2
+
+###
+POST http://localhost:5074/games
+Content-Type: application/json
+
+{
+    "name":"ETS",
+    "genreId": 5,
+    "price": 5.99,
+    "releaseDate": "2020-08-15"
+}
+
+###
+PUT http://localhost:5074/games/2
+Content-Type: application/json
+
+{
+    "name": "Valorent",
+    "genreId": 4,
+    "price": 2.99,
+    "releaseDate": "2024-09-01"
+}
+
+###
+DELETE http://localhost:5074/games/1
+
+###
+GET http://localhost:5074/genres/
